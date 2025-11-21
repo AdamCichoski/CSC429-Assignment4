@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Premium Ultrabook",
+    "if": [
+      "budget_high",
+      "portable",
+      "long_battery"
+    ],
+    "then": "recommend:premium_ultrabook",
+    "priority": 5
+  },
+  {
+    "name": "Student Budget Ultrabook",
+    "if": [
+      "budget_low",
+      "office_only",
+      "portable"
+    ],
+    "then": "recommend:budget_ultrabook",
+    "priority": 4
+  },
+  {
+    "name": "Midrange Gaming Laptop",
+    "if": [
+      "gaming",
+      "budget_medium"
+    ],
+    "then": "recommend:midrange_gaming_laptop",
+    "priority": 4
+  },
+  {
+    "name": "High-End Gaming Laptop",
+    "if": [
+      "gaming",
+      "budget_high"
+    ],
+    "then": "recommend:high_end_gaming_laptop",
+    "priority": 5
+  },
+  {
+    "name": "Creative Work Needs RAM",
+    "if": [
+      "creative_work",
+      "portable"
+    ],
+    "then": "spec:ram_16_plus",
+    "priority": 3
+  },
+  {
+    "name": "Creative Work Needs Display",
+    "if": [
+      "creative_work",
+      "large_screen"
+    ],
+    "then": "spec:display_15_plus_color_accurate",
+    "priority": 3
+  },
+  {
+    "name": "Travel and Long Battery",
+    "if": [
+      "travel_often",
+      "long_battery"
+    ],
+    "then": "spec:battery_60wh_plus",
+    "priority": 3
+  },
+  {
+    "name": "macOS Required",
+    "if": [
+      "pref_os_macos"
+    ],
+    "then": "spec:macos_required",
+    "priority": 2
+  },
+  {
+    "name": "AI Acceleration Needed",
+    "if": [
+      "needs_ai_accel"
+    ],
+    "then": "spec:gpu_with_tensor_cores",
+    "priority": 2
+  },
+  {
+    "name": "Linux Friendly Hardware",
+    "if": [
+      "pref_os_linux",
+      "office_only"
+    ],
+    "then": "spec:linux_friendly_hw",
+    "priority": 2
+  }
+]
